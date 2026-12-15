@@ -1,0 +1,26 @@
+{
+  "name": "@superstack-solutions/coop-webchain",
+  "version": "0.1.0",
+  "description": "Co-op Mini WebChains: append-only Git-backed SHA-384 + Ed25519 + ML-DSA-65 proof ledgers with encrypted cooperative blob availability.",
+  "type": "module",
+  "bin": {
+    "coop-webchain": "./bin/coop-webchain.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/coop_webchain.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "webchain",
+    "git-ledger",
+    "sha384",
+    "ed25519",
+    "ml-dsa-65",
+    "post-quantum",
+    "cooperative-storage",
+    "superstack"
+  ]
+}
