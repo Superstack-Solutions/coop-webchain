@@ -7,7 +7,7 @@
     "coop-webchain": "./bin/coop-webchain.mjs"
   },
   "scripts": {
-    "test": "node --test test/coop_webchain.test.mjs"
+    "test": "node --test test/coop_webchain.test.mjs test/webproof.test.mjs"
   },
   "engines": {
     "node": ">=20.0.0"

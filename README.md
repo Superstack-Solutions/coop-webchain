@@ -31,7 +31,16 @@ node bin/coop-webchain.mjs pin tx-notary-coop-01 ./README.md
 
 # Verify the entire hash chain, signatures, and pinned blobs
 node bin/coop-webchain.mjs verify tx-notary-coop-01
+# Verify the live SuperStack website's 7-Line WebProof (zero-trust!)
+node bin/coop-webchain.mjs verify-site https://superstack.solutions/
 ```
+
+---
+
+## 7-Line Proof of Real Website (`SUPERSTACK-WEBPROOF-V1`)
+Every signed page carries a 7-line cryptographic header at lines 1–7 (`<!DOCTYPE html>` + domain + `body_sha384` of lines 8 → EOF + `key_id` + UTC timestamp + offline `Ed25519` signature). Modifying even 1 byte anywhere on the page or copying lines 1–7 to another domain causes `verify-site` to fail immediately.
+
+The official SuperStack public verification key is published at `trust/superstack_webproof_public.pem` (the private key stays strictly offline).
 
 ---
 

@@ -3,6 +3,7 @@
 .env.*
 !.env.example
 *.pem
+!trust/*_public.pem
 *.key
 *.p12
 *.pfx
